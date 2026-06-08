@@ -21,21 +21,6 @@ As a core contributor to this project, I was responsible for designing and imple
 * Built chatbot APIs and frontend-backend communication.
 * Optimized retrieval accuracy and response quality.
 * Implemented conversation management and query routing.
-
-### 📊 Dashboard & Analytics Enhancements
-
-* Improved placement analytics visualization.
-* Enhanced reporting workflows.
-* Optimized dashboard performance and data retrieval.
-* Implemented additional statistical insights.
-
-### 🔧 System Improvements
-
-* Improved API structure and backend maintainability.
-* Enhanced user experience across multiple modules.
-* Contributed to feature integration and testing.
-* Assisted in debugging, optimization, and deployment workflows.
-
 ---
 
 # 📖 Overview
